@@ -1,0 +1,9 @@
+<h2>Listado de usuarios</h2>
+
+@if (usuarios | async; as lista) {
+  <ul>
+    @for (item of lista; track $index) {
+      <li> {{item.id}}.- {{ item.nombre }}</li>
+    }
+  </ul>
+}

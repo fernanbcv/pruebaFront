@@ -1,3 +1,8 @@
 import { Routes } from '@angular/router';
 
-export const routes: Routes = [];
+import {UsuarioComponent} from './usuario/usuario';
+
+export const routes: Routes = [
+  { path: '', component: UsuarioComponent },
+  { path: '**', redirectTo: '' }
+];
